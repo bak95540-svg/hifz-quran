@@ -1,0 +1,5 @@
+<svg width="192" height="192" xmlns="http://www.w3.org/2000/svg">
+  <rect width="192" height="192" rx="32" fill="#08080E"/>
+  <rect x="8" y="8" width="176" height="176" rx="28" fill="none" stroke="#D4A843" stroke-width="2" opacity="0.3"/>
+  <text x="96" y="110" text-anchor="middle" fill="#D4A843" font-size="72" font-family="serif">حفظ</text>
+</svg>
